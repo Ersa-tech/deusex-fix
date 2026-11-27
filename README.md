@@ -139,8 +139,8 @@ GitHub Actions runs the same checks on `windows-latest`.
 
 ## Credits
 
-- [Deus Exe](https://kentie.net/article/dxguide/) by Kentie. Version 8.1, downloaded from <https://kentie.net/article/dxguide/files/DeusExe-v8.1.zip>. Not redistributed here.
-- [OpenGLDrv](https://coding.hanfling.de/opengldrv/) by Sebastian Kaufel (Hanfling). Deus Ex 1112fm build dated 2026-10-29, downloaded from <https://coding.hanfling.de/opengldrv/release/OpenGLDrv-DeusEx-1112fm-20261029.zip>. Not redistributed here.
-- Background on the game's configuration and Windows issues: [Deus Ex on PCGamingWiki](https://www.pcgamingwiki.com/wiki/Deus_Ex).
+This repository is MIT licensed. See [LICENSE](LICENSE). That license covers only the script in this repo. It does not cover the two programs the script downloads, and those programs are not committed here.
 
-This repository is MIT licensed. See [LICENSE](LICENSE). The downloaded launcher and renderer remain under whatever terms their authors set.
+- [Deus Exe v8.1](https://kentie.net/article/dxguide/) by Kentie. Official download: <https://kentie.net/article/dxguide/files/DeusExe-v8.1.zip>. The v8.1 executable's version resource is Copyright (C) 2016 Kentie. The [source repository](https://github.com/mkentie/DeusExe) does not publish a license file, so Deus Exe is not open-source and is not relicensed by the MIT license above.
+- [OpenGLDrv](https://coding.hanfling.de/opengldrv/) for Deus Ex 1112fm, build 2026-10-29, by Sebastian Kaufel (Hanfling). Official download: <https://coding.hanfling.de/opengldrv/release/OpenGLDrv-DeusEx-1112fm-20261029.zip>. The release notes say "2022-2026 by Sebastian Kaufel" and do not grant an open-source license. The renderer stays under his copyright.
+- Background on the game's configuration and Windows issues: [Deus Ex on PCGamingWiki](https://www.pcgamingwiki.com/wiki/Deus_Ex).
