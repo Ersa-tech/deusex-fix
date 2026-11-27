@@ -29,6 +29,7 @@ Describe 'Resolve-PinnedFile' {
 
 Describe 'Expand-ZipArchiveSafe' {
     It 'rejects an archive entry that escapes the destination' {
+        Add-Type -AssemblyName System.IO.Compression
         Add-Type -AssemblyName System.IO.Compression.FileSystem
         $zipPath = Join-Path -Path $TestDrive -ChildPath 'slip.zip'
         $archive = [System.IO.Compression.ZipFile]::Open($zipPath, [System.IO.Compression.ZipArchiveMode]::Create)
