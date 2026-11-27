@@ -1,0 +1,5 @@
+backups/
+cache/
+last-backup.txt
+*.zip
+.deusex-fix-write-test-*
